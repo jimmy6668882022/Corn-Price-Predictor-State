@@ -413,7 +413,7 @@ st.markdown("""
 </div>
 """, unsafe_allow_html=True)
 
-st.title("🌽 Harvest or Hold? Nebraska Corn Market Forecaster")
+st.title("🌽 Harvest or Hold? Nebraska Corn Price Forecaster")
 
 view_mode = st.radio("Select Dashboard View:", ["👨‍🌾 Simple View", "📊 Advanced View"], horizontal=True)
 st.markdown("---")
